@@ -1,11 +1,6 @@
 @import "tailwindcss";
 
-
-
-body{
-    background-color: rgb(45,43,43);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
 }
